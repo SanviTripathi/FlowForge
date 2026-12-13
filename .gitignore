@@ -1,0 +1,31 @@
+﻿# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+**/secrets/
+**/credentials/
+
+# Java / Maven generated files
+**/target/
+*.class
+
+# Node / frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Local workflow data, execution history and generated artifacts
+flowforge/data/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+**/dist-tests/
